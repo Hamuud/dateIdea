@@ -1,7 +1,56 @@
 {
-  "updatedAt": "2026-11-28T03:10:55.259109+00:00",
+  "updatedAt": "2026-11-29T01:55:35.124221+00:00",
   "cinema": "ternopil",
   "movies": [
+    {
+      "id": "ternopil-1238",
+      "title": "Чарокрай: Королівство магії 3Д",
+      "slug": "charokraj-korolivstvo-magiyi-3d",
+      "genres": "Сімейний, Комедія, Фентезі, Пригоди, Анімація",
+      "ageLimit": "0+",
+      "poster": "https://firebasestorage.googleapis.com/v0/b/miromax-cda62.appspot.com/o/moviesPosters%2F1794231102554?alt=media",
+      "trailer": "https://www.youtube.com/embed/d9OGAt2i75s",
+      "showtimes": [
+        {
+          "time": "12:25",
+          "hall": "Зал №2",
+          "format": "3D"
+        },
+        {
+          "time": "14:35",
+          "hall": "Зал №2",
+          "format": "3D"
+        }
+      ],
+      "detailUrl": "https://miromax.ua/movies/charokraj-korolivstvo-magiyi-3d?cinema=ternopil"
+    },
+    {
+      "id": "ternopil-1239",
+      "title": "Чарокрай: Королівство магії",
+      "slug": "charokraj-korolivstvo-magiyi",
+      "genres": "Анімація, Сімейний, Комедія, Фентезі, Пригоди",
+      "ageLimit": "0+",
+      "poster": "https://firebasestorage.googleapis.com/v0/b/miromax-cda62.appspot.com/o/moviesPosters%2F1794231103309?alt=media",
+      "trailer": "https://www.youtube.com/embed/bkO8GantLL8",
+      "showtimes": [
+        {
+          "time": "10:20",
+          "hall": "Зал №2",
+          "format": "2D"
+        },
+        {
+          "time": "16:15",
+          "hall": "Зал №4",
+          "format": "2D"
+        },
+        {
+          "time": "17:05",
+          "hall": "Зал №3",
+          "format": "2D"
+        }
+      ],
+      "detailUrl": "https://miromax.ua/movies/charokraj-korolivstvo-magiyi?cinema=ternopil"
+    },
     {
       "id": "ternopil-1234",
       "title": "S Миколай та загублений лист",
@@ -30,31 +79,31 @@
       "detailUrl": "https://miromax.ua/movies/s-mikolaj-ta-zagublenij-list?cinema=ternopil"
     },
     {
-      "id": "ternopil-1221",
-      "title": "Голодні ігри: Світанок перед Жнивами",
-      "slug": "golodni-igri-svitanok-pered-zhnivami",
-      "genres": "Фентезі, Екшн, Фантастика",
-      "ageLimit": "16+",
-      "poster": "https://firebasestorage.googleapis.com/v0/b/miromax-cda62.appspot.com/o/moviesPosters%2F1794316599768?alt=media",
-      "trailer": "https://www.youtube.com/embed/5vmHS_ROeFI",
+      "id": "ternopil-1240",
+      "title": "Скажене Різдво",
+      "slug": "skazhene-rizdvo",
+      "genres": "Сімейний, Комедія",
+      "ageLimit": "0+",
+      "poster": "https://firebasestorage.googleapis.com/v0/b/miromax-cda62.appspot.com/o/moviesPosters%2F1794231103866?alt=media",
+      "trailer": "https://www.youtube.com/embed/aKwUrxxAzGY",
       "showtimes": [
         {
-          "time": "10:00",
-          "hall": "Зал №4",
+          "time": "13:00",
+          "hall": "Зал №3",
           "format": "2D"
         },
         {
-          "time": "13:10",
-          "hall": "Зал №4",
+          "time": "19:15",
+          "hall": "Зал №3",
           "format": "2D"
         },
         {
-          "time": "18:20",
+          "time": "21:25",
           "hall": "Зал №4",
           "format": "2D"
         }
       ],
-      "detailUrl": "https://miromax.ua/movies/golodni-igri-svitanok-pered-zhnivami?cinema=ternopil"
+      "detailUrl": "https://miromax.ua/movies/skazhene-rizdvo?cinema=ternopil"
     },
     {
       "id": "ternopil-1230",
@@ -121,80 +170,31 @@
       "detailUrl": "https://miromax.ua/movies/skrudzh-i-duhi-rizdva?cinema=ternopil"
     },
     {
-      "id": "ternopil-1238",
-      "title": "Чарокрай: Королівство магії 3Д",
-      "slug": "charokraj-korolivstvo-magiyi-3d",
-      "genres": "Сімейний, Комедія, Фентезі, Пригоди, Анімація",
-      "ageLimit": "0+",
-      "poster": "https://firebasestorage.googleapis.com/v0/b/miromax-cda62.appspot.com/o/moviesPosters%2F1794231102554?alt=media",
-      "trailer": "https://www.youtube.com/embed/d9OGAt2i75s",
+      "id": "ternopil-1221",
+      "title": "Голодні ігри: Світанок перед Жнивами",
+      "slug": "golodni-igri-svitanok-pered-zhnivami",
+      "genres": "Фентезі, Екшн, Фантастика",
+      "ageLimit": "16+",
+      "poster": "https://firebasestorage.googleapis.com/v0/b/miromax-cda62.appspot.com/o/moviesPosters%2F1794316599768?alt=media",
+      "trailer": "https://www.youtube.com/embed/K4_VHMsCFoc",
       "showtimes": [
         {
-          "time": "12:25",
-          "hall": "Зал №2",
-          "format": "3D"
-        },
-        {
-          "time": "14:35",
-          "hall": "Зал №2",
-          "format": "3D"
-        }
-      ],
-      "detailUrl": "https://miromax.ua/movies/charokraj-korolivstvo-magiyi-3d?cinema=ternopil"
-    },
-    {
-      "id": "ternopil-1239",
-      "title": "Чарокрай: Королівство магії",
-      "slug": "charokraj-korolivstvo-magiyi",
-      "genres": "Анімація, Сімейний, Комедія, Фентезі, Пригоди",
-      "ageLimit": "0+",
-      "poster": "https://firebasestorage.googleapis.com/v0/b/miromax-cda62.appspot.com/o/moviesPosters%2F1794231103309?alt=media",
-      "trailer": "https://www.youtube.com/embed/bkO8GantLL8",
-      "showtimes": [
-        {
-          "time": "10:20",
-          "hall": "Зал №2",
-          "format": "2D"
-        },
-        {
-          "time": "16:15",
+          "time": "10:00",
           "hall": "Зал №4",
           "format": "2D"
         },
         {
-          "time": "17:05",
-          "hall": "Зал №3",
-          "format": "2D"
-        }
-      ],
-      "detailUrl": "https://miromax.ua/movies/charokraj-korolivstvo-magiyi?cinema=ternopil"
-    },
-    {
-      "id": "ternopil-1240",
-      "title": "Скажене Різдво",
-      "slug": "skazhene-rizdvo",
-      "genres": "Сімейний, Комедія",
-      "ageLimit": "0+",
-      "poster": "https://firebasestorage.googleapis.com/v0/b/miromax-cda62.appspot.com/o/moviesPosters%2F1794231103866?alt=media",
-      "trailer": "https://www.youtube.com/embed/aKwUrxxAzGY",
-      "showtimes": [
-        {
-          "time": "13:00",
-          "hall": "Зал №3",
+          "time": "13:10",
+          "hall": "Зал №4",
           "format": "2D"
         },
         {
-          "time": "19:15",
-          "hall": "Зал №3",
-          "format": "2D"
-        },
-        {
-          "time": "21:25",
+          "time": "18:20",
           "hall": "Зал №4",
           "format": "2D"
         }
       ],
-      "detailUrl": "https://miromax.ua/movies/skazhene-rizdvo?cinema=ternopil"
+      "detailUrl": "https://miromax.ua/movies/golodni-igri-svitanok-pered-zhnivami?cinema=ternopil"
     },
     {
       "id": "ternopil-1225",
