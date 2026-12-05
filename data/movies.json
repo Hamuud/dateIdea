@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T10:33:55.019105+00:00",
+  "updatedAt": "2026-12-05T02:49:44.642463+00:00",
   "cinema": "ternopil",
   "movies": [
     {
@@ -11,6 +11,11 @@
       "poster": "https://firebasestorage.googleapis.com/v0/b/miromax-cda62.appspot.com/o/moviesPosters%2F1793286460860?alt=media",
       "trailer": "https://www.youtube.com/embed/laaLiV_7yfY",
       "showtimes": [
+        {
+          "time": "12:00",
+          "hall": "Зал №1",
+          "format": "2D"
+        },
         {
           "time": "21:05",
           "hall": "Зал №2",
@@ -46,61 +51,17 @@
       "trailer": "https://www.youtube.com/embed/bkO8GantLL8",
       "showtimes": [
         {
+          "time": "10:20",
+          "hall": "Зал №2",
+          "format": "2D"
+        },
+        {
           "time": "17:10",
           "hall": "Зал №3",
           "format": "2D"
         }
       ],
       "detailUrl": "https://miromax.ua/movies/charokraj-korolivstvo-magiyi?cinema=ternopil"
-    },
-    {
-      "id": "ternopil-1243",
-      "title": "Люта нічка-2",
-      "slug": "lyuta-nichka-2",
-      "genres": "Комедія, Фентезі, Бойовик",
-      "ageLimit": "16+",
-      "poster": "https://firebasestorage.googleapis.com/v0/b/miromax-cda62.appspot.com/o/moviesPosters%2F1794499319939?alt=media",
-      "trailer": "https://www.youtube.com/embed/OrUss9y5wDQ",
-      "showtimes": [
-        {
-          "time": "12:25",
-          "hall": "Зал №2",
-          "format": "2D"
-        },
-        {
-          "time": "15:00",
-          "hall": "Зал №3",
-          "format": "2D"
-        },
-        {
-          "time": "18:50",
-          "hall": "Зал №2",
-          "format": "2D"
-        },
-        {
-          "time": "21:10",
-          "hall": "Зал №3",
-          "format": "2D"
-        }
-      ],
-      "detailUrl": "https://miromax.ua/movies/lyuta-nichka-2?cinema=ternopil"
-    },
-    {
-      "id": "ternopil-1253",
-      "title": "Космічна пастка",
-      "slug": "kosmichna-pastka",
-      "genres": "Трилер, Екшн, Фантастика",
-      "ageLimit": "12+",
-      "poster": "https://firebasestorage.googleapis.com/v0/b/miromax-cda62.appspot.com/o/moviesPosters%2F1796090545987?alt=media",
-      "trailer": "https://www.youtube.com/embed/ivQ3WW2Jc0U",
-      "showtimes": [
-        {
-          "time": "14:05",
-          "hall": "Зал №1",
-          "format": "2D"
-        }
-      ],
-      "detailUrl": "https://miromax.ua/movies/kosmichna-pastka?cinema=ternopil"
     },
     {
       "id": "ternopil-1221",
@@ -111,6 +72,11 @@
       "poster": "https://firebasestorage.googleapis.com/v0/b/miromax-cda62.appspot.com/o/moviesPosters%2F1794316599768?alt=media",
       "trailer": "https://www.youtube.com/embed/K4_VHMsCFoc",
       "showtimes": [
+        {
+          "time": "10:00",
+          "hall": "Зал №4",
+          "format": "2D"
+        },
         {
           "time": "13:10",
           "hall": "Зал №4",
@@ -123,6 +89,55 @@
         }
       ],
       "detailUrl": "https://miromax.ua/movies/golodni-igri-svitanok-pered-zhnivami?cinema=ternopil"
+    },
+    {
+      "id": "ternopil-1234",
+      "title": "S Миколай та загублений лист",
+      "slug": "s-mikolaj-ta-zagublenij-list",
+      "genres": "Сімейна комедія",
+      "ageLimit": "0+",
+      "poster": "https://firebasestorage.googleapis.com/v0/b/miromax-cda62.appspot.com/o/moviesPosters%2F1793798792323?alt=media",
+      "trailer": "https://www.youtube.com/embed/gB7sEnVpINo",
+      "showtimes": [
+        {
+          "time": "10:10",
+          "hall": "Зал №1",
+          "format": "2D"
+        }
+      ],
+      "detailUrl": "https://miromax.ua/movies/s-mikolaj-ta-zagublenij-list?cinema=ternopil"
+    },
+    {
+      "id": "ternopil-1218",
+      "title": "Скрудж і духи Різдва",
+      "slug": "skrudzh-i-duhi-rizdva",
+      "genres": "Комедія, Фентезі",
+      "ageLimit": "12+",
+      "poster": "https://firebasestorage.googleapis.com/v0/b/miromax-cda62.appspot.com/o/moviesPosters%2F1791465748234?alt=media",
+      "trailer": "https://www.youtube.com/embed/k17NWUisBk8",
+      "showtimes": [
+        {
+          "time": "10:40",
+          "hall": "Зал №3",
+          "format": "2D"
+        },
+        {
+          "time": "16:00",
+          "hall": "Зал №1",
+          "format": "2D"
+        },
+        {
+          "time": "18:30",
+          "hall": "Зал №1",
+          "format": "2D"
+        },
+        {
+          "time": "20:55",
+          "hall": "Зал №1",
+          "format": "2D"
+        }
+      ],
+      "detailUrl": "https://miromax.ua/movies/skrudzh-i-duhi-rizdva?cinema=ternopil"
     },
     {
       "id": "ternopil-1240",
@@ -157,31 +172,53 @@
       "detailUrl": "https://miromax.ua/movies/skazhene-rizdvo?cinema=ternopil"
     },
     {
-      "id": "ternopil-1218",
-      "title": "Скрудж і духи Різдва",
-      "slug": "skrudzh-i-duhi-rizdva",
-      "genres": "Комедія, Фентезі",
+      "id": "ternopil-1253",
+      "title": "Космічна пастка",
+      "slug": "kosmichna-pastka",
+      "genres": "Трилер, Екшн, Фантастика",
       "ageLimit": "12+",
-      "poster": "https://firebasestorage.googleapis.com/v0/b/miromax-cda62.appspot.com/o/moviesPosters%2F1791465748234?alt=media",
-      "trailer": "https://www.youtube.com/embed/k17NWUisBk8",
+      "poster": "https://firebasestorage.googleapis.com/v0/b/miromax-cda62.appspot.com/o/moviesPosters%2F1796090545987?alt=media",
+      "trailer": "https://www.youtube.com/embed/ivQ3WW2Jc0U",
       "showtimes": [
         {
-          "time": "16:00",
-          "hall": "Зал №1",
-          "format": "2D"
-        },
-        {
-          "time": "18:30",
-          "hall": "Зал №1",
-          "format": "2D"
-        },
-        {
-          "time": "20:55",
+          "time": "14:05",
           "hall": "Зал №1",
           "format": "2D"
         }
       ],
-      "detailUrl": "https://miromax.ua/movies/skrudzh-i-duhi-rizdva?cinema=ternopil"
+      "detailUrl": "https://miromax.ua/movies/kosmichna-pastka?cinema=ternopil"
+    },
+    {
+      "id": "ternopil-1243",
+      "title": "Люта нічка-2",
+      "slug": "lyuta-nichka-2",
+      "genres": "Комедія, Фентезі, Бойовик",
+      "ageLimit": "16+",
+      "poster": "https://firebasestorage.googleapis.com/v0/b/miromax-cda62.appspot.com/o/moviesPosters%2F1794499319939?alt=media",
+      "trailer": "https://www.youtube.com/embed/OrUss9y5wDQ",
+      "showtimes": [
+        {
+          "time": "12:25",
+          "hall": "Зал №2",
+          "format": "2D"
+        },
+        {
+          "time": "15:00",
+          "hall": "Зал №3",
+          "format": "2D"
+        },
+        {
+          "time": "18:50",
+          "hall": "Зал №2",
+          "format": "2D"
+        },
+        {
+          "time": "21:10",
+          "hall": "Зал №3",
+          "format": "2D"
+        }
+      ],
+      "detailUrl": "https://miromax.ua/movies/lyuta-nichka-2?cinema=ternopil"
     },
     {
       "id": "ternopil-1244",
