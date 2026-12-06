@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T02:49:44.642463+00:00",
+  "updatedAt": "2026-12-06T02:11:36.483920+00:00",
   "cinema": "ternopil",
   "movies": [
     {
@@ -62,50 +62,6 @@
         }
       ],
       "detailUrl": "https://miromax.ua/movies/charokraj-korolivstvo-magiyi?cinema=ternopil"
-    },
-    {
-      "id": "ternopil-1221",
-      "title": "Голодні ігри: Світанок перед Жнивами",
-      "slug": "golodni-igri-svitanok-pered-zhnivami",
-      "genres": "Фентезі, Екшн, Фантастика",
-      "ageLimit": "16+",
-      "poster": "https://firebasestorage.googleapis.com/v0/b/miromax-cda62.appspot.com/o/moviesPosters%2F1794316599768?alt=media",
-      "trailer": "https://www.youtube.com/embed/K4_VHMsCFoc",
-      "showtimes": [
-        {
-          "time": "10:00",
-          "hall": "Зал №4",
-          "format": "2D"
-        },
-        {
-          "time": "13:10",
-          "hall": "Зал №4",
-          "format": "2D"
-        },
-        {
-          "time": "18:20",
-          "hall": "Зал №4",
-          "format": "2D"
-        }
-      ],
-      "detailUrl": "https://miromax.ua/movies/golodni-igri-svitanok-pered-zhnivami?cinema=ternopil"
-    },
-    {
-      "id": "ternopil-1234",
-      "title": "S Миколай та загублений лист",
-      "slug": "s-mikolaj-ta-zagublenij-list",
-      "genres": "Сімейна комедія",
-      "ageLimit": "0+",
-      "poster": "https://firebasestorage.googleapis.com/v0/b/miromax-cda62.appspot.com/o/moviesPosters%2F1793798792323?alt=media",
-      "trailer": "https://www.youtube.com/embed/gB7sEnVpINo",
-      "showtimes": [
-        {
-          "time": "10:10",
-          "hall": "Зал №1",
-          "format": "2D"
-        }
-      ],
-      "detailUrl": "https://miromax.ua/movies/s-mikolaj-ta-zagublenij-list?cinema=ternopil"
     },
     {
       "id": "ternopil-1218",
@@ -172,21 +128,31 @@
       "detailUrl": "https://miromax.ua/movies/skazhene-rizdvo?cinema=ternopil"
     },
     {
-      "id": "ternopil-1253",
-      "title": "Космічна пастка",
-      "slug": "kosmichna-pastka",
-      "genres": "Трилер, Екшн, Фантастика",
-      "ageLimit": "12+",
-      "poster": "https://firebasestorage.googleapis.com/v0/b/miromax-cda62.appspot.com/o/moviesPosters%2F1796090545987?alt=media",
-      "trailer": "https://www.youtube.com/embed/ivQ3WW2Jc0U",
+      "id": "ternopil-1221",
+      "title": "Голодні ігри: Світанок перед Жнивами",
+      "slug": "golodni-igri-svitanok-pered-zhnivami",
+      "genres": "Фентезі, Екшн, Фантастика",
+      "ageLimit": "16+",
+      "poster": "https://firebasestorage.googleapis.com/v0/b/miromax-cda62.appspot.com/o/moviesPosters%2F1794316599768?alt=media",
+      "trailer": "https://www.youtube.com/embed/K4_VHMsCFoc",
       "showtimes": [
         {
-          "time": "14:05",
-          "hall": "Зал №1",
+          "time": "10:00",
+          "hall": "Зал №4",
+          "format": "2D"
+        },
+        {
+          "time": "13:10",
+          "hall": "Зал №4",
+          "format": "2D"
+        },
+        {
+          "time": "18:20",
+          "hall": "Зал №4",
           "format": "2D"
         }
       ],
-      "detailUrl": "https://miromax.ua/movies/kosmichna-pastka?cinema=ternopil"
+      "detailUrl": "https://miromax.ua/movies/golodni-igri-svitanok-pered-zhnivami?cinema=ternopil"
     },
     {
       "id": "ternopil-1243",
@@ -221,13 +187,47 @@
       "detailUrl": "https://miromax.ua/movies/lyuta-nichka-2?cinema=ternopil"
     },
     {
+      "id": "ternopil-1234",
+      "title": "S Миколай та загублений лист",
+      "slug": "s-mikolaj-ta-zagublenij-list",
+      "genres": "Сімейна комедія",
+      "ageLimit": "0+",
+      "poster": "https://firebasestorage.googleapis.com/v0/b/miromax-cda62.appspot.com/o/moviesPosters%2F1793798792323?alt=media",
+      "trailer": "https://www.youtube.com/embed/gB7sEnVpINo",
+      "showtimes": [
+        {
+          "time": "10:10",
+          "hall": "Зал №1",
+          "format": "2D"
+        }
+      ],
+      "detailUrl": "https://miromax.ua/movies/s-mikolaj-ta-zagublenij-list?cinema=ternopil"
+    },
+    {
+      "id": "ternopil-1253",
+      "title": "Космічна пастка",
+      "slug": "kosmichna-pastka",
+      "genres": "Трилер, Екшн, Фантастика",
+      "ageLimit": "12+",
+      "poster": "https://firebasestorage.googleapis.com/v0/b/miromax-cda62.appspot.com/o/moviesPosters%2F1796090545987?alt=media",
+      "trailer": "https://www.youtube.com/embed/ivQ3WW2Jc0U",
+      "showtimes": [
+        {
+          "time": "14:05",
+          "hall": "Зал №1",
+          "format": "2D"
+        }
+      ],
+      "detailUrl": "https://miromax.ua/movies/kosmichna-pastka?cinema=ternopil"
+    },
+    {
       "id": "ternopil-1244",
       "title": "Попіл і олівці",
       "slug": "popil-i-olivci",
       "genres": "Анімація, Документальний, Військовий",
       "ageLimit": "16+",
       "poster": "https://firebasestorage.googleapis.com/v0/b/miromax-cda62.appspot.com/o/moviesPosters%2F1794499320510?alt=media",
-      "trailer": "https://www.youtube.com/embed/PAnsQRgc5-k",
+      "trailer": "https://www.youtube.com/embed/KoBQRaZKOpU",
       "showtimes": [
         {
           "time": "16:45",
