@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T02:11:36.483920+00:00",
+  "updatedAt": "2026-12-07T02:22:27.063896+00:00",
   "cinema": "ternopil",
   "movies": [
     {
@@ -64,6 +64,38 @@
       "detailUrl": "https://miromax.ua/movies/charokraj-korolivstvo-magiyi?cinema=ternopil"
     },
     {
+      "id": "ternopil-1240",
+      "title": "Скажене Різдво",
+      "slug": "skazhene-rizdvo",
+      "genres": "Сімейний, Комедія",
+      "ageLimit": "0+",
+      "poster": "https://firebasestorage.googleapis.com/v0/b/miromax-cda62.appspot.com/o/moviesPosters%2F1794231103866?alt=media",
+      "trailer": "https://www.youtube.com/embed/aKwUrxxAzGY",
+      "showtimes": [
+        {
+          "time": "13:00",
+          "hall": "Зал №3",
+          "format": "2D"
+        },
+        {
+          "time": "16:15",
+          "hall": "Зал №4",
+          "format": "2D"
+        },
+        {
+          "time": "19:15",
+          "hall": "Зал №3",
+          "format": "2D"
+        },
+        {
+          "time": "21:25",
+          "hall": "Зал №4",
+          "format": "2D"
+        }
+      ],
+      "detailUrl": "https://miromax.ua/movies/skazhene-rizdvo?cinema=ternopil"
+    },
+    {
       "id": "ternopil-1218",
       "title": "Скрудж і духи Різдва",
       "slug": "skrudzh-i-duhi-rizdva",
@@ -96,36 +128,21 @@
       "detailUrl": "https://miromax.ua/movies/skrudzh-i-duhi-rizdva?cinema=ternopil"
     },
     {
-      "id": "ternopil-1240",
-      "title": "Скажене Різдво",
-      "slug": "skazhene-rizdvo",
-      "genres": "Сімейний, Комедія",
+      "id": "ternopil-1234",
+      "title": "S Миколай та загублений лист",
+      "slug": "s-mikolaj-ta-zagublenij-list",
+      "genres": "Сімейна комедія",
       "ageLimit": "0+",
-      "poster": "https://firebasestorage.googleapis.com/v0/b/miromax-cda62.appspot.com/o/moviesPosters%2F1794231103866?alt=media",
-      "trailer": "https://www.youtube.com/embed/aKwUrxxAzGY",
+      "poster": "https://firebasestorage.googleapis.com/v0/b/miromax-cda62.appspot.com/o/moviesPosters%2F1793798792323?alt=media",
+      "trailer": "https://www.youtube.com/embed/gB7sEnVpINo",
       "showtimes": [
         {
-          "time": "13:00",
-          "hall": "Зал №3",
-          "format": "2D"
-        },
-        {
-          "time": "16:15",
-          "hall": "Зал №4",
-          "format": "2D"
-        },
-        {
-          "time": "19:15",
-          "hall": "Зал №3",
-          "format": "2D"
-        },
-        {
-          "time": "21:25",
-          "hall": "Зал №4",
+          "time": "10:10",
+          "hall": "Зал №1",
           "format": "2D"
         }
       ],
-      "detailUrl": "https://miromax.ua/movies/skazhene-rizdvo?cinema=ternopil"
+      "detailUrl": "https://miromax.ua/movies/s-mikolaj-ta-zagublenij-list?cinema=ternopil"
     },
     {
       "id": "ternopil-1221",
@@ -185,23 +202,6 @@
         }
       ],
       "detailUrl": "https://miromax.ua/movies/lyuta-nichka-2?cinema=ternopil"
-    },
-    {
-      "id": "ternopil-1234",
-      "title": "S Миколай та загублений лист",
-      "slug": "s-mikolaj-ta-zagublenij-list",
-      "genres": "Сімейна комедія",
-      "ageLimit": "0+",
-      "poster": "https://firebasestorage.googleapis.com/v0/b/miromax-cda62.appspot.com/o/moviesPosters%2F1793798792323?alt=media",
-      "trailer": "https://www.youtube.com/embed/gB7sEnVpINo",
-      "showtimes": [
-        {
-          "time": "10:10",
-          "hall": "Зал №1",
-          "format": "2D"
-        }
-      ],
-      "detailUrl": "https://miromax.ua/movies/s-mikolaj-ta-zagublenij-list?cinema=ternopil"
     },
     {
       "id": "ternopil-1253",
