@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T02:22:27.063896+00:00",
+  "updatedAt": "2026-12-08T07:01:17.729729+00:00",
   "cinema": "ternopil",
   "movies": [
     {
@@ -64,38 +64,6 @@
       "detailUrl": "https://miromax.ua/movies/charokraj-korolivstvo-magiyi?cinema=ternopil"
     },
     {
-      "id": "ternopil-1240",
-      "title": "Скажене Різдво",
-      "slug": "skazhene-rizdvo",
-      "genres": "Сімейний, Комедія",
-      "ageLimit": "0+",
-      "poster": "https://firebasestorage.googleapis.com/v0/b/miromax-cda62.appspot.com/o/moviesPosters%2F1794231103866?alt=media",
-      "trailer": "https://www.youtube.com/embed/aKwUrxxAzGY",
-      "showtimes": [
-        {
-          "time": "13:00",
-          "hall": "Зал №3",
-          "format": "2D"
-        },
-        {
-          "time": "16:15",
-          "hall": "Зал №4",
-          "format": "2D"
-        },
-        {
-          "time": "19:15",
-          "hall": "Зал №3",
-          "format": "2D"
-        },
-        {
-          "time": "21:25",
-          "hall": "Зал №4",
-          "format": "2D"
-        }
-      ],
-      "detailUrl": "https://miromax.ua/movies/skazhene-rizdvo?cinema=ternopil"
-    },
-    {
       "id": "ternopil-1218",
       "title": "Скрудж і духи Різдва",
       "slug": "skrudzh-i-duhi-rizdva",
@@ -128,6 +96,38 @@
       "detailUrl": "https://miromax.ua/movies/skrudzh-i-duhi-rizdva?cinema=ternopil"
     },
     {
+      "id": "ternopil-1240",
+      "title": "Скажене Різдво",
+      "slug": "skazhene-rizdvo",
+      "genres": "Сімейний, Комедія",
+      "ageLimit": "0+",
+      "poster": "https://firebasestorage.googleapis.com/v0/b/miromax-cda62.appspot.com/o/moviesPosters%2F1794231103866?alt=media",
+      "trailer": "https://www.youtube.com/embed/aKwUrxxAzGY",
+      "showtimes": [
+        {
+          "time": "13:00",
+          "hall": "Зал №3",
+          "format": "2D"
+        },
+        {
+          "time": "16:15",
+          "hall": "Зал №4",
+          "format": "2D"
+        },
+        {
+          "time": "19:15",
+          "hall": "Зал №3",
+          "format": "2D"
+        },
+        {
+          "time": "21:25",
+          "hall": "Зал №4",
+          "format": "2D"
+        }
+      ],
+      "detailUrl": "https://miromax.ua/movies/skazhene-rizdvo?cinema=ternopil"
+    },
+    {
       "id": "ternopil-1234",
       "title": "S Миколай та загублений лист",
       "slug": "s-mikolaj-ta-zagublenij-list",
@@ -151,7 +151,7 @@
       "genres": "Фентезі, Екшн, Фантастика",
       "ageLimit": "16+",
       "poster": "https://firebasestorage.googleapis.com/v0/b/miromax-cda62.appspot.com/o/moviesPosters%2F1794316599768?alt=media",
-      "trailer": "https://www.youtube.com/embed/K4_VHMsCFoc",
+      "trailer": "https://www.youtube.com/embed/5vmHS_ROeFI",
       "showtimes": [
         {
           "time": "10:00",
@@ -170,6 +170,23 @@
         }
       ],
       "detailUrl": "https://miromax.ua/movies/golodni-igri-svitanok-pered-zhnivami?cinema=ternopil"
+    },
+    {
+      "id": "ternopil-1244",
+      "title": "Попіл і олівці",
+      "slug": "popil-i-olivci",
+      "genres": "Анімація, Документальний, Військовий",
+      "ageLimit": "16+",
+      "poster": "https://firebasestorage.googleapis.com/v0/b/miromax-cda62.appspot.com/o/moviesPosters%2F1794499320510?alt=media",
+      "trailer": "https://www.youtube.com/embed/KoBQRaZKOpU",
+      "showtimes": [
+        {
+          "time": "16:45",
+          "hall": "Зал №2",
+          "format": "2D"
+        }
+      ],
+      "detailUrl": "https://miromax.ua/movies/popil-i-olivci?cinema=ternopil"
     },
     {
       "id": "ternopil-1243",
@@ -219,23 +236,6 @@
         }
       ],
       "detailUrl": "https://miromax.ua/movies/kosmichna-pastka?cinema=ternopil"
-    },
-    {
-      "id": "ternopil-1244",
-      "title": "Попіл і олівці",
-      "slug": "popil-i-olivci",
-      "genres": "Анімація, Документальний, Військовий",
-      "ageLimit": "16+",
-      "poster": "https://firebasestorage.googleapis.com/v0/b/miromax-cda62.appspot.com/o/moviesPosters%2F1794499320510?alt=media",
-      "trailer": "https://www.youtube.com/embed/KoBQRaZKOpU",
-      "showtimes": [
-        {
-          "time": "16:45",
-          "hall": "Зал №2",
-          "format": "2D"
-        }
-      ],
-      "detailUrl": "https://miromax.ua/movies/popil-i-olivci?cinema=ternopil"
     }
   ]
 }
