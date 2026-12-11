@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T09:17:26.545398+00:00",
+  "updatedAt": "2026-12-11T10:49:41.762660+00:00",
   "cinema": "ternopil",
   "movies": [
     {
@@ -28,40 +28,6 @@
         }
       ],
       "detailUrl": "https://miromax.ua/movies/skrudzh-i-duhi-rizdva?cinema=ternopil"
-    },
-    {
-      "id": "ternopil-631",
-      "title": "Дюна: Частина друга",
-      "slug": "dyuna-chastina-druga",
-      "genres": "Пригодницький, Бойовик, Фантастика",
-      "ageLimit": "16+",
-      "poster": "https://firebasestorage.googleapis.com/v0/b/miromax-cda62.appspot.com/o/moviesPosters%2F1796731866124?alt=media",
-      "trailer": "https://www.youtube.com/embed/aZSqdax1uC0",
-      "showtimes": [
-        {
-          "time": "20:00",
-          "hall": "Зал №3",
-          "format": "2D"
-        }
-      ],
-      "detailUrl": "https://miromax.ua/movies/dyuna-chastina-druga?cinema=ternopil"
-    },
-    {
-      "id": "ternopil-1239",
-      "title": "Чарокрай: Королівство магії",
-      "slug": "charokraj-korolivstvo-magiyi",
-      "genres": "Фентезі, Пригоди, Анімація, Сімейний, Комедія",
-      "ageLimit": "0+",
-      "poster": "https://firebasestorage.googleapis.com/v0/b/miromax-cda62.appspot.com/o/moviesPosters%2F1794231103309?alt=media",
-      "trailer": "https://www.youtube.com/embed/bkO8GantLL8",
-      "showtimes": [
-        {
-          "time": "11:40",
-          "hall": "Зал №4",
-          "format": "2D"
-        }
-      ],
-      "detailUrl": "https://miromax.ua/movies/charokraj-korolivstvo-magiyi?cinema=ternopil"
     },
     {
       "id": "ternopil-1230",
@@ -147,38 +113,21 @@
       "detailUrl": "https://miromax.ua/movies/golodni-igri-svitanok-pered-zhnivami?cinema=ternopil"
     },
     {
-      "id": "ternopil-1243",
-      "title": "Люта нічка-2",
-      "slug": "lyuta-nichka-2",
-      "genres": "Комедія, Фентезі, Бойовик",
+      "id": "ternopil-631",
+      "title": "Дюна: Частина друга",
+      "slug": "dyuna-chastina-druga",
+      "genres": "Пригодницький, Бойовик, Фантастика",
       "ageLimit": "16+",
-      "poster": "https://firebasestorage.googleapis.com/v0/b/miromax-cda62.appspot.com/o/moviesPosters%2F1794499319939?alt=media",
-      "trailer": "https://www.youtube.com/embed/OrUss9y5wDQ",
+      "poster": "https://firebasestorage.googleapis.com/v0/b/miromax-cda62.appspot.com/o/moviesPosters%2F1796731866124?alt=media",
+      "trailer": "https://www.youtube.com/embed/ygtS6q3EL7Y",
       "showtimes": [
         {
-          "time": "12:30",
-          "hall": "Зал №1",
-          "format": "2D"
-        }
-      ],
-      "detailUrl": "https://miromax.ua/movies/lyuta-nichka-2?cinema=ternopil"
-    },
-    {
-      "id": "ternopil-180",
-      "title": "Дюна",
-      "slug": "dyuna",
-      "genres": "Фантастичний екшн, Пригоди, Пригодницький, Бойовик, Фантастика",
-      "ageLimit": "12+",
-      "poster": "https://firebasestorage.googleapis.com/v0/b/miromax-cda62.appspot.com/o/moviesPosters%2F1796717144242?alt=media",
-      "trailer": "https://www.youtube.com/embed/Ljzu52GMytk",
-      "showtimes": [
-        {
-          "time": "16:40",
+          "time": "20:00",
           "hall": "Зал №3",
           "format": "2D"
         }
       ],
-      "detailUrl": "https://miromax.ua/movies/dyuna?cinema=ternopil"
+      "detailUrl": "https://miromax.ua/movies/dyuna-chastina-druga?cinema=ternopil"
     },
     {
       "id": "ternopil-1254",
@@ -196,6 +145,23 @@
         }
       ],
       "detailUrl": "https://miromax.ua/movies/ti-pobachish-vse?cinema=ternopil"
+    },
+    {
+      "id": "ternopil-180",
+      "title": "Дюна",
+      "slug": "dyuna",
+      "genres": "Фантастичний екшн, Пригоди, Пригодницький, Бойовик, Фантастика",
+      "ageLimit": "12+",
+      "poster": "https://firebasestorage.googleapis.com/v0/b/miromax-cda62.appspot.com/o/moviesPosters%2F1796717144242?alt=media",
+      "trailer": "https://www.youtube.com/embed/Ljzu52GMytk",
+      "showtimes": [
+        {
+          "time": "16:40",
+          "hall": "Зал №3",
+          "format": "2D"
+        }
+      ],
+      "detailUrl": "https://miromax.ua/movies/dyuna?cinema=ternopil"
     },
     {
       "id": "ternopil-1246",
