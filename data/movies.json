@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T10:49:41.762660+00:00",
+  "updatedAt": "2026-12-12T10:54:46.877495+00:00",
   "cinema": "ternopil",
   "movies": [
     {
@@ -91,13 +91,30 @@
       "detailUrl": "https://miromax.ua/movies/bojovi-murahi-arni-i-barni?cinema=ternopil"
     },
     {
+      "id": "ternopil-631",
+      "title": "Дюна: Частина друга",
+      "slug": "dyuna-chastina-druga",
+      "genres": "Пригодницький, Бойовик, Фантастика",
+      "ageLimit": "16+",
+      "poster": "https://firebasestorage.googleapis.com/v0/b/miromax-cda62.appspot.com/o/moviesPosters%2F1796731866124?alt=media",
+      "trailer": "https://www.youtube.com/embed/Ljzu52GMytk",
+      "showtimes": [
+        {
+          "time": "20:00",
+          "hall": "Зал №3",
+          "format": "2D"
+        }
+      ],
+      "detailUrl": "https://miromax.ua/movies/dyuna-chastina-druga?cinema=ternopil"
+    },
+    {
       "id": "ternopil-1221",
       "title": "Голодні ігри: Світанок перед Жнивами",
       "slug": "golodni-igri-svitanok-pered-zhnivami",
       "genres": "Фентезі, Екшн, Фантастика",
       "ageLimit": "16+",
       "poster": "https://firebasestorage.googleapis.com/v0/b/miromax-cda62.appspot.com/o/moviesPosters%2F1794316599768?alt=media",
-      "trailer": "https://www.youtube.com/embed/5vmHS_ROeFI",
+      "trailer": "https://www.youtube.com/embed/K4_VHMsCFoc",
       "showtimes": [
         {
           "time": "13:30",
@@ -111,23 +128,6 @@
         }
       ],
       "detailUrl": "https://miromax.ua/movies/golodni-igri-svitanok-pered-zhnivami?cinema=ternopil"
-    },
-    {
-      "id": "ternopil-631",
-      "title": "Дюна: Частина друга",
-      "slug": "dyuna-chastina-druga",
-      "genres": "Пригодницький, Бойовик, Фантастика",
-      "ageLimit": "16+",
-      "poster": "https://firebasestorage.googleapis.com/v0/b/miromax-cda62.appspot.com/o/moviesPosters%2F1796731866124?alt=media",
-      "trailer": "https://www.youtube.com/embed/ygtS6q3EL7Y",
-      "showtimes": [
-        {
-          "time": "20:00",
-          "hall": "Зал №3",
-          "format": "2D"
-        }
-      ],
-      "detailUrl": "https://miromax.ua/movies/dyuna-chastina-druga?cinema=ternopil"
     },
     {
       "id": "ternopil-1254",
