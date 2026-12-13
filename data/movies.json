@@ -1,7 +1,29 @@
 {
-  "updatedAt": "2026-12-12T10:54:46.877495+00:00",
+  "updatedAt": "2026-12-13T09:01:00.818615+00:00",
   "cinema": "ternopil",
   "movies": [
+    {
+      "id": "ternopil-1221",
+      "title": "Голодні ігри: Світанок перед Жнивами",
+      "slug": "golodni-igri-svitanok-pered-zhnivami",
+      "genres": "Фентезі, Екшн, Фантастика",
+      "ageLimit": "16+",
+      "poster": "https://firebasestorage.googleapis.com/v0/b/miromax-cda62.appspot.com/o/moviesPosters%2F1794316599768?alt=media",
+      "trailer": "https://www.youtube.com/embed/5vmHS_ROeFI",
+      "showtimes": [
+        {
+          "time": "13:30",
+          "hall": "Зал №3",
+          "format": "2D"
+        },
+        {
+          "time": "15:40",
+          "hall": "Зал №2",
+          "format": "2D"
+        }
+      ],
+      "detailUrl": "https://miromax.ua/movies/golodni-igri-svitanok-pered-zhnivami?cinema=ternopil"
+    },
     {
       "id": "ternopil-1218",
       "title": "Скрудж і духи Різдва",
@@ -11,6 +33,11 @@
       "poster": "https://firebasestorage.googleapis.com/v0/b/miromax-cda62.appspot.com/o/moviesPosters%2F1791465748234?alt=media",
       "trailer": "https://www.youtube.com/embed/Ilq8aFncMP4",
       "showtimes": [
+        {
+          "time": "11:00",
+          "hall": "Зал №2",
+          "format": "2D"
+        },
         {
           "time": "15:25",
           "hall": "Зал №4",
@@ -28,23 +55,6 @@
         }
       ],
       "detailUrl": "https://miromax.ua/movies/skrudzh-i-duhi-rizdva?cinema=ternopil"
-    },
-    {
-      "id": "ternopil-1230",
-      "title": "Знайомство з Факерами-3",
-      "slug": "znajomstvo-z-fakerami-3",
-      "genres": "Комедія",
-      "ageLimit": "12+",
-      "poster": "https://firebasestorage.googleapis.com/v0/b/miromax-cda62.appspot.com/o/moviesPosters%2F1793286460860?alt=media",
-      "trailer": "https://www.youtube.com/embed/laaLiV_7yfY",
-      "showtimes": [
-        {
-          "time": "20:10",
-          "hall": "Зал №1",
-          "format": "2D"
-        }
-      ],
-      "detailUrl": "https://miromax.ua/movies/znajomstvo-z-fakerami-3?cinema=ternopil"
     },
     {
       "id": "ternopil-1240",
@@ -97,7 +107,7 @@
       "genres": "Пригодницький, Бойовик, Фантастика",
       "ageLimit": "16+",
       "poster": "https://firebasestorage.googleapis.com/v0/b/miromax-cda62.appspot.com/o/moviesPosters%2F1796731866124?alt=media",
-      "trailer": "https://www.youtube.com/embed/Ljzu52GMytk",
+      "trailer": "https://www.youtube.com/embed/ygtS6q3EL7Y",
       "showtimes": [
         {
           "time": "20:00",
@@ -108,26 +118,38 @@
       "detailUrl": "https://miromax.ua/movies/dyuna-chastina-druga?cinema=ternopil"
     },
     {
-      "id": "ternopil-1221",
-      "title": "Голодні ігри: Світанок перед Жнивами",
-      "slug": "golodni-igri-svitanok-pered-zhnivami",
-      "genres": "Фентезі, Екшн, Фантастика",
-      "ageLimit": "16+",
-      "poster": "https://firebasestorage.googleapis.com/v0/b/miromax-cda62.appspot.com/o/moviesPosters%2F1794316599768?alt=media",
-      "trailer": "https://www.youtube.com/embed/K4_VHMsCFoc",
+      "id": "ternopil-1239",
+      "title": "Чарокрай: Королівство магії",
+      "slug": "charokraj-korolivstvo-magiyi",
+      "genres": "Фентезі, Пригоди, Анімація, Сімейний, Комедія",
+      "ageLimit": "0+",
+      "poster": "https://firebasestorage.googleapis.com/v0/b/miromax-cda62.appspot.com/o/moviesPosters%2F1794231103309?alt=media",
+      "trailer": "https://www.youtube.com/embed/bkO8GantLL8",
       "showtimes": [
         {
-          "time": "13:30",
-          "hall": "Зал №3",
-          "format": "2D"
-        },
-        {
-          "time": "15:40",
-          "hall": "Зал №2",
+          "time": "11:40",
+          "hall": "Зал №4",
           "format": "2D"
         }
       ],
-      "detailUrl": "https://miromax.ua/movies/golodni-igri-svitanok-pered-zhnivami?cinema=ternopil"
+      "detailUrl": "https://miromax.ua/movies/charokraj-korolivstvo-magiyi?cinema=ternopil"
+    },
+    {
+      "id": "ternopil-1243",
+      "title": "Люта нічка-2",
+      "slug": "lyuta-nichka-2",
+      "genres": "Комедія, Фентезі, Бойовик",
+      "ageLimit": "16+",
+      "poster": "https://firebasestorage.googleapis.com/v0/b/miromax-cda62.appspot.com/o/moviesPosters%2F1794499319939?alt=media",
+      "trailer": "https://www.youtube.com/embed/OrUss9y5wDQ",
+      "showtimes": [
+        {
+          "time": "12:30",
+          "hall": "Зал №1",
+          "format": "2D"
+        }
+      ],
+      "detailUrl": "https://miromax.ua/movies/lyuta-nichka-2?cinema=ternopil"
     },
     {
       "id": "ternopil-1254",
@@ -162,6 +184,23 @@
         }
       ],
       "detailUrl": "https://miromax.ua/movies/dyuna?cinema=ternopil"
+    },
+    {
+      "id": "ternopil-1230",
+      "title": "Знайомство з Факерами-3",
+      "slug": "znajomstvo-z-fakerami-3",
+      "genres": "Комедія",
+      "ageLimit": "12+",
+      "poster": "https://firebasestorage.googleapis.com/v0/b/miromax-cda62.appspot.com/o/moviesPosters%2F1793286460860?alt=media",
+      "trailer": "https://www.youtube.com/embed/laaLiV_7yfY",
+      "showtimes": [
+        {
+          "time": "20:10",
+          "hall": "Зал №1",
+          "format": "2D"
+        }
+      ],
+      "detailUrl": "https://miromax.ua/movies/znajomstvo-z-fakerami-3?cinema=ternopil"
     },
     {
       "id": "ternopil-1246",
