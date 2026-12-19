@@ -1,56 +1,7 @@
 {
-  "updatedAt": "2026-12-18T00:20:10.088491+00:00",
+  "updatedAt": "2026-12-19T00:12:34.929723+00:00",
   "cinema": "ternopil",
   "movies": [
-    {
-      "id": "ternopil-1239",
-      "title": "Чарокрай: Королівство магії",
-      "slug": "charokraj-korolivstvo-magiyi",
-      "genres": "Фентезі, Пригоди, Анімація, Сімейний, Комедія",
-      "ageLimit": "0+",
-      "poster": "https://firebasestorage.googleapis.com/v0/b/miromax-cda62.appspot.com/o/moviesPosters%2F1794231103309?alt=media",
-      "trailer": "https://www.youtube.com/embed/bkO8GantLL8",
-      "showtimes": [
-        {
-          "time": "10:20",
-          "hall": "Зал №2",
-          "format": "2D"
-        }
-      ],
-      "detailUrl": "https://miromax.ua/movies/charokraj-korolivstvo-magiyi?cinema=ternopil"
-    },
-    {
-      "id": "ternopil-1247",
-      "title": "Дюна: Частина третя",
-      "slug": "dyuna-chastina-tretya",
-      "genres": "Драма, Пригоди, Екшн, Наукова фантастика",
-      "ageLimit": "16+",
-      "poster": "https://firebasestorage.googleapis.com/v0/b/miromax-cda62.appspot.com/o/moviesPosters%2F1794499321958?alt=media",
-      "trailer": "https://www.youtube.com/embed/rL5Vi2FWhRM",
-      "showtimes": [
-        {
-          "time": "10:30",
-          "hall": "Зал №1",
-          "format": "2D"
-        },
-        {
-          "time": "13:30",
-          "hall": "Зал №1",
-          "format": "2D"
-        },
-        {
-          "time": "16:30",
-          "hall": "Зал №1",
-          "format": "2D"
-        },
-        {
-          "time": "19:30",
-          "hall": "Зал №1",
-          "format": "2D"
-        }
-      ],
-      "detailUrl": "https://miromax.ua/movies/dyuna-chastina-tretya?cinema=ternopil"
-    },
     {
       "id": "ternopil-1248",
       "title": "Месники: Сходження Доктора Дума 3Д",
@@ -85,7 +36,7 @@
       "genres": "Пригоди, Супергеройський екшн, Наукова фантастика",
       "ageLimit": "12+",
       "poster": "https://firebasestorage.googleapis.com/v0/b/miromax-cda62.appspot.com/o/moviesPosters%2F1794499322535?alt=media",
-      "trailer": "https://www.youtube.com/embed/f-lBRMSd90Q",
+      "trailer": "https://www.youtube.com/embed/vbnyZaeQoDw",
       "showtimes": [
         {
           "time": "10:40",
@@ -136,6 +87,55 @@
         }
       ],
       "detailUrl": "https://miromax.ua/movies/bojovi-murahi-arni-i-barni?cinema=ternopil"
+    },
+    {
+      "id": "ternopil-1247",
+      "title": "Дюна: Частина третя",
+      "slug": "dyuna-chastina-tretya",
+      "genres": "Драма, Пригоди, Екшн, Наукова фантастика",
+      "ageLimit": "16+",
+      "poster": "https://firebasestorage.googleapis.com/v0/b/miromax-cda62.appspot.com/o/moviesPosters%2F1794499321958?alt=media",
+      "trailer": "https://www.youtube.com/embed/rL5Vi2FWhRM",
+      "showtimes": [
+        {
+          "time": "10:30",
+          "hall": "Зал №1",
+          "format": "2D"
+        },
+        {
+          "time": "13:30",
+          "hall": "Зал №1",
+          "format": "2D"
+        },
+        {
+          "time": "16:30",
+          "hall": "Зал №1",
+          "format": "2D"
+        },
+        {
+          "time": "19:30",
+          "hall": "Зал №1",
+          "format": "2D"
+        }
+      ],
+      "detailUrl": "https://miromax.ua/movies/dyuna-chastina-tretya?cinema=ternopil"
+    },
+    {
+      "id": "ternopil-1239",
+      "title": "Чарокрай: Королівство магії",
+      "slug": "charokraj-korolivstvo-magiyi",
+      "genres": "Фентезі, Пригоди, Анімація, Сімейний, Комедія",
+      "ageLimit": "0+",
+      "poster": "https://firebasestorage.googleapis.com/v0/b/miromax-cda62.appspot.com/o/moviesPosters%2F1794231103309?alt=media",
+      "trailer": "https://www.youtube.com/embed/bkO8GantLL8",
+      "showtimes": [
+        {
+          "time": "10:20",
+          "hall": "Зал №2",
+          "format": "2D"
+        }
+      ],
+      "detailUrl": "https://miromax.ua/movies/charokraj-korolivstvo-magiyi?cinema=ternopil"
     },
     {
       "id": "ternopil-1240",
