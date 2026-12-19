@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T00:12:34.929723+00:00",
+  "updatedAt": "2026-12-19T23:47:28.562040+00:00",
   "cinema": "ternopil",
   "movies": [
     {
@@ -72,21 +72,38 @@
       "detailUrl": "https://miromax.ua/movies/mesniki-shodzhennya-doktora-duma?cinema=ternopil"
     },
     {
-      "id": "ternopil-1245",
-      "title": "Бойові мурахи Арні і Барні",
-      "slug": "bojovi-murahi-arni-i-barni",
-      "genres": "Комедія, Пригоди, Анімація",
+      "id": "ternopil-1240",
+      "title": "Скажене Різдво",
+      "slug": "skazhene-rizdvo",
+      "genres": "Сімейний, Комедія",
       "ageLimit": "0+",
-      "poster": "https://firebasestorage.googleapis.com/v0/b/miromax-cda62.appspot.com/o/moviesPosters%2F1796714508156?alt=media",
-      "trailer": "https://www.youtube.com/embed/AA47NaFVs40",
+      "poster": "https://firebasestorage.googleapis.com/v0/b/miromax-cda62.appspot.com/o/moviesPosters%2F1794231103866?alt=media",
+      "trailer": "https://www.youtube.com/embed/aKwUrxxAzGY",
       "showtimes": [
         {
-          "time": "10:10",
+          "time": "21:30",
           "hall": "Зал №4",
           "format": "2D"
         }
       ],
-      "detailUrl": "https://miromax.ua/movies/bojovi-murahi-arni-i-barni?cinema=ternopil"
+      "detailUrl": "https://miromax.ua/movies/skazhene-rizdvo?cinema=ternopil"
+    },
+    {
+      "id": "ternopil-1239",
+      "title": "Чарокрай: Королівство магії",
+      "slug": "charokraj-korolivstvo-magiyi",
+      "genres": "Фентезі, Пригоди, Анімація, Сімейний, Комедія",
+      "ageLimit": "0+",
+      "poster": "https://firebasestorage.googleapis.com/v0/b/miromax-cda62.appspot.com/o/moviesPosters%2F1794231103309?alt=media",
+      "trailer": "https://www.youtube.com/embed/bkO8GantLL8",
+      "showtimes": [
+        {
+          "time": "10:20",
+          "hall": "Зал №2",
+          "format": "2D"
+        }
+      ],
+      "detailUrl": "https://miromax.ua/movies/charokraj-korolivstvo-magiyi?cinema=ternopil"
     },
     {
       "id": "ternopil-1247",
@@ -121,38 +138,21 @@
       "detailUrl": "https://miromax.ua/movies/dyuna-chastina-tretya?cinema=ternopil"
     },
     {
-      "id": "ternopil-1239",
-      "title": "Чарокрай: Королівство магії",
-      "slug": "charokraj-korolivstvo-magiyi",
-      "genres": "Фентезі, Пригоди, Анімація, Сімейний, Комедія",
+      "id": "ternopil-1245",
+      "title": "Бойові мурахи Арні і Барні",
+      "slug": "bojovi-murahi-arni-i-barni",
+      "genres": "Комедія, Пригоди, Анімація",
       "ageLimit": "0+",
-      "poster": "https://firebasestorage.googleapis.com/v0/b/miromax-cda62.appspot.com/o/moviesPosters%2F1794231103309?alt=media",
-      "trailer": "https://www.youtube.com/embed/bkO8GantLL8",
+      "poster": "https://firebasestorage.googleapis.com/v0/b/miromax-cda62.appspot.com/o/moviesPosters%2F1796714508156?alt=media",
+      "trailer": "https://www.youtube.com/embed/AA47NaFVs40",
       "showtimes": [
         {
-          "time": "10:20",
-          "hall": "Зал №2",
-          "format": "2D"
-        }
-      ],
-      "detailUrl": "https://miromax.ua/movies/charokraj-korolivstvo-magiyi?cinema=ternopil"
-    },
-    {
-      "id": "ternopil-1240",
-      "title": "Скажене Різдво",
-      "slug": "skazhene-rizdvo",
-      "genres": "Сімейний, Комедія",
-      "ageLimit": "0+",
-      "poster": "https://firebasestorage.googleapis.com/v0/b/miromax-cda62.appspot.com/o/moviesPosters%2F1794231103866?alt=media",
-      "trailer": "https://www.youtube.com/embed/aKwUrxxAzGY",
-      "showtimes": [
-        {
-          "time": "21:30",
+          "time": "10:10",
           "hall": "Зал №4",
           "format": "2D"
         }
       ],
-      "detailUrl": "https://miromax.ua/movies/skazhene-rizdvo?cinema=ternopil"
+      "detailUrl": "https://miromax.ua/movies/bojovi-murahi-arni-i-barni?cinema=ternopil"
     },
     {
       "id": "ternopil-1218",
