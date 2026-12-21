@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T23:47:28.562040+00:00",
+  "updatedAt": "2026-12-21T00:17:54.076956+00:00",
   "cinema": "ternopil",
   "movies": [
     {
@@ -36,7 +36,7 @@
       "genres": "Пригоди, Супергеройський екшн, Наукова фантастика",
       "ageLimit": "12+",
       "poster": "https://firebasestorage.googleapis.com/v0/b/miromax-cda62.appspot.com/o/moviesPosters%2F1794499322535?alt=media",
-      "trailer": "https://www.youtube.com/embed/vbnyZaeQoDw",
+      "trailer": "https://www.youtube.com/embed/f-lBRMSd90Q",
       "showtimes": [
         {
           "time": "10:40",
@@ -72,23 +72,6 @@
       "detailUrl": "https://miromax.ua/movies/mesniki-shodzhennya-doktora-duma?cinema=ternopil"
     },
     {
-      "id": "ternopil-1240",
-      "title": "Скажене Різдво",
-      "slug": "skazhene-rizdvo",
-      "genres": "Сімейний, Комедія",
-      "ageLimit": "0+",
-      "poster": "https://firebasestorage.googleapis.com/v0/b/miromax-cda62.appspot.com/o/moviesPosters%2F1794231103866?alt=media",
-      "trailer": "https://www.youtube.com/embed/aKwUrxxAzGY",
-      "showtimes": [
-        {
-          "time": "21:30",
-          "hall": "Зал №4",
-          "format": "2D"
-        }
-      ],
-      "detailUrl": "https://miromax.ua/movies/skazhene-rizdvo?cinema=ternopil"
-    },
-    {
       "id": "ternopil-1239",
       "title": "Чарокрай: Королівство магії",
       "slug": "charokraj-korolivstvo-magiyi",
@@ -112,7 +95,7 @@
       "genres": "Драма, Пригоди, Екшн, Наукова фантастика",
       "ageLimit": "16+",
       "poster": "https://firebasestorage.googleapis.com/v0/b/miromax-cda62.appspot.com/o/moviesPosters%2F1794499321958?alt=media",
-      "trailer": "https://www.youtube.com/embed/rL5Vi2FWhRM",
+      "trailer": "https://www.youtube.com/embed/oaqvjkF-XgI",
       "showtimes": [
         {
           "time": "10:30",
@@ -153,6 +136,23 @@
         }
       ],
       "detailUrl": "https://miromax.ua/movies/bojovi-murahi-arni-i-barni?cinema=ternopil"
+    },
+    {
+      "id": "ternopil-1240",
+      "title": "Скажене Різдво",
+      "slug": "skazhene-rizdvo",
+      "genres": "Сімейний, Комедія",
+      "ageLimit": "0+",
+      "poster": "https://firebasestorage.googleapis.com/v0/b/miromax-cda62.appspot.com/o/moviesPosters%2F1794231103866?alt=media",
+      "trailer": "https://www.youtube.com/embed/aKwUrxxAzGY",
+      "showtimes": [
+        {
+          "time": "21:30",
+          "hall": "Зал №4",
+          "format": "2D"
+        }
+      ],
+      "detailUrl": "https://miromax.ua/movies/skazhene-rizdvo?cinema=ternopil"
     },
     {
       "id": "ternopil-1218",
