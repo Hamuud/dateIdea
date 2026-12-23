@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T02:35:54.002870+00:00",
+  "updatedAt": "2026-12-23T01:10:05.138471+00:00",
   "cinema": "ternopil",
   "movies": [
     {
@@ -36,7 +36,7 @@
       "genres": "Пригоди, Супергеройський екшн, Наукова фантастика",
       "ageLimit": "12+",
       "poster": "https://firebasestorage.googleapis.com/v0/b/miromax-cda62.appspot.com/o/moviesPosters%2F1794499322535?alt=media",
-      "trailer": "https://www.youtube.com/embed/f-lBRMSd90Q",
+      "trailer": "https://www.youtube.com/embed/BjDX6IVzlZk",
       "showtimes": [
         {
           "time": "10:40",
@@ -72,38 +72,6 @@
       "detailUrl": "https://miromax.ua/movies/mesniki-shodzhennya-doktora-duma?cinema=ternopil"
     },
     {
-      "id": "ternopil-1247",
-      "title": "Дюна: Частина третя",
-      "slug": "dyuna-chastina-tretya",
-      "genres": "Драма, Пригоди, Екшн, Наукова фантастика",
-      "ageLimit": "16+",
-      "poster": "https://firebasestorage.googleapis.com/v0/b/miromax-cda62.appspot.com/o/moviesPosters%2F1794499321958?alt=media",
-      "trailer": "https://www.youtube.com/embed/tHsgYVxkM-8",
-      "showtimes": [
-        {
-          "time": "10:30",
-          "hall": "Зал №1",
-          "format": "2D"
-        },
-        {
-          "time": "13:30",
-          "hall": "Зал №1",
-          "format": "2D"
-        },
-        {
-          "time": "16:30",
-          "hall": "Зал №1",
-          "format": "2D"
-        },
-        {
-          "time": "19:30",
-          "hall": "Зал №1",
-          "format": "2D"
-        }
-      ],
-      "detailUrl": "https://miromax.ua/movies/dyuna-chastina-tretya?cinema=ternopil"
-    },
-    {
       "id": "ternopil-1239",
       "title": "Чарокрай: Королівство магії",
       "slug": "charokraj-korolivstvo-magiyi",
@@ -121,21 +89,26 @@
       "detailUrl": "https://miromax.ua/movies/charokraj-korolivstvo-magiyi?cinema=ternopil"
     },
     {
-      "id": "ternopil-1245",
-      "title": "Бойові мурахи Арні і Барні",
-      "slug": "bojovi-murahi-arni-i-barni",
-      "genres": "Комедія, Пригоди, Анімація",
-      "ageLimit": "0+",
-      "poster": "https://firebasestorage.googleapis.com/v0/b/miromax-cda62.appspot.com/o/moviesPosters%2F1796714508156?alt=media",
-      "trailer": "https://www.youtube.com/embed/AA47NaFVs40",
+      "id": "ternopil-1257",
+      "title": "Angry Birds у кіно-3",
+      "slug": "angry-birds-u-kino-3",
+      "genres": "Сімейний, Анімаційна пригода",
+      "ageLimit": "~0+",
+      "poster": "https://firebasestorage.googleapis.com/v0/b/miromax-cda62.appspot.com/o/moviesPosters%2F1797338363381?alt=media",
+      "trailer": "https://www.youtube.com/embed/GVywrltfzmE",
       "showtimes": [
         {
-          "time": "10:10",
-          "hall": "Зал №4",
+          "time": "10:30",
+          "hall": "Зал №1",
+          "format": "2D"
+        },
+        {
+          "time": "12:35",
+          "hall": "Зал №1",
           "format": "2D"
         }
       ],
-      "detailUrl": "https://miromax.ua/movies/bojovi-murahi-arni-i-barni?cinema=ternopil"
+      "detailUrl": "https://miromax.ua/movies/angry-birds-u-kino-3?cinema=ternopil"
     },
     {
       "id": "ternopil-1218",
@@ -144,7 +117,7 @@
       "genres": "Комедія, Фентезі",
       "ageLimit": "12+",
       "poster": "https://firebasestorage.googleapis.com/v0/b/miromax-cda62.appspot.com/o/moviesPosters%2F1791465748234?alt=media",
-      "trailer": "https://www.youtube.com/embed/k17NWUisBk8",
+      "trailer": "https://www.youtube.com/embed/Ilq8aFncMP4",
       "showtimes": [
         {
           "time": "20:55",
@@ -170,6 +143,50 @@
         }
       ],
       "detailUrl": "https://miromax.ua/movies/skazhene-rizdvo?cinema=ternopil"
+    },
+    {
+      "id": "ternopil-1247",
+      "title": "Дюна: Частина третя",
+      "slug": "dyuna-chastina-tretya",
+      "genres": "Драма, Пригоди, Екшн, Наукова фантастика",
+      "ageLimit": "16+",
+      "poster": "https://firebasestorage.googleapis.com/v0/b/miromax-cda62.appspot.com/o/moviesPosters%2F1794499321958?alt=media",
+      "trailer": "https://www.youtube.com/embed/rL5Vi2FWhRM",
+      "showtimes": [
+        {
+          "time": "14:40",
+          "hall": "Зал №1",
+          "format": "2D"
+        },
+        {
+          "time": "17:35",
+          "hall": "Зал №1",
+          "format": "2D"
+        },
+        {
+          "time": "20:30",
+          "hall": "Зал №1",
+          "format": "2D"
+        }
+      ],
+      "detailUrl": "https://miromax.ua/movies/dyuna-chastina-tretya?cinema=ternopil"
+    },
+    {
+      "id": "ternopil-1245",
+      "title": "Бойові мурахи Арні і Барні",
+      "slug": "bojovi-murahi-arni-i-barni",
+      "genres": "Комедія, Пригоди, Анімація",
+      "ageLimit": "0+",
+      "poster": "https://firebasestorage.googleapis.com/v0/b/miromax-cda62.appspot.com/o/moviesPosters%2F1796714508156?alt=media",
+      "trailer": "https://www.youtube.com/embed/AA47NaFVs40",
+      "showtimes": [
+        {
+          "time": "10:10",
+          "hall": "Зал №4",
+          "format": "2D"
+        }
+      ],
+      "detailUrl": "https://miromax.ua/movies/bojovi-murahi-arni-i-barni?cinema=ternopil"
     }
   ]
 }
