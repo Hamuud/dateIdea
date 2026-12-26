@@ -1,46 +1,7 @@
 {
-  "updatedAt": "2026-12-25T01:10:34.184129+00:00",
+  "updatedAt": "2026-12-26T00:59:50.912834+00:00",
   "cinema": "ternopil",
   "movies": [
-    {
-      "id": "ternopil-1261",
-      "title": "Джуманджі: Велика втеча 3Д",
-      "slug": "dzhumandzhi-velika-vtecha-3d",
-      "genres": "Комедія, Пригоди, Екшн",
-      "ageLimit": "12+",
-      "poster": "https://firebasestorage.googleapis.com/v0/b/miromax-cda62.appspot.com/o/moviesPosters%2F1797610556066?alt=media",
-      "trailer": "https://www.youtube.com/embed/BnGBHbjIrnY",
-      "showtimes": [
-        {
-          "time": "20:40",
-          "hall": "Зал №2",
-          "format": "3D"
-        }
-      ],
-      "detailUrl": "https://miromax.ua/movies/dzhumandzhi-velika-vtecha-3d?cinema=ternopil"
-    },
-    {
-      "id": "ternopil-1262",
-      "title": "Джуманджі: Велика втеча",
-      "slug": "dzhumandzhi-velika-vtecha",
-      "genres": "Комедія, Пригоди, Екшн",
-      "ageLimit": "12+",
-      "poster": "https://firebasestorage.googleapis.com/v0/b/miromax-cda62.appspot.com/o/moviesPosters%2F1797610556784?alt=media",
-      "trailer": "https://www.youtube.com/embed/V3zdV44tFI0",
-      "showtimes": [
-        {
-          "time": "14:35",
-          "hall": "Зал №1",
-          "format": "2D"
-        },
-        {
-          "time": "19:05",
-          "hall": "Зал №1",
-          "format": "2D"
-        }
-      ],
-      "detailUrl": "https://miromax.ua/movies/dzhumandzhi-velika-vtecha?cinema=ternopil"
-    },
     {
       "id": "ternopil-1247",
       "title": "Дюна: Частина третя",
@@ -69,53 +30,70 @@
       "detailUrl": "https://miromax.ua/movies/dyuna-chastina-tretya?cinema=ternopil"
     },
     {
-      "id": "ternopil-1248",
-      "title": "Месники: Сходження Доктора Дума 3Д",
-      "slug": "mesniki-shodzhennya-doktora-duma-3d",
-      "genres": "Пригоди, Супергеройський екшн, Наукова фантастика",
+      "id": "ternopil-1261",
+      "title": "Джуманджі: Велика втеча 3Д",
+      "slug": "dzhumandzhi-velika-vtecha-3d",
+      "genres": "Комедія, Пригоди, Екшн",
       "ageLimit": "12+",
-      "poster": "https://firebasestorage.googleapis.com/v0/b/miromax-cda62.appspot.com/o/moviesPosters%2F1794499322145?alt=media",
-      "trailer": "https://www.youtube.com/embed/vbnyZaeQoDw",
+      "poster": "https://firebasestorage.googleapis.com/v0/b/miromax-cda62.appspot.com/o/moviesPosters%2F1797610556066?alt=media",
+      "trailer": "https://www.youtube.com/embed/V3zdV44tFI0",
       "showtimes": [
         {
-          "time": "14:05",
-          "hall": "Зал №2",
-          "format": "3D"
-        },
-        {
-          "time": "17:20",
+          "time": "20:40",
           "hall": "Зал №2",
           "format": "3D"
         }
       ],
-      "detailUrl": "https://miromax.ua/movies/mesniki-shodzhennya-doktora-duma-3d?cinema=ternopil"
+      "detailUrl": "https://miromax.ua/movies/dzhumandzhi-velika-vtecha-3d?cinema=ternopil"
     },
     {
-      "id": "ternopil-1249",
-      "title": "Месники: Сходження Доктора Дума",
-      "slug": "mesniki-shodzhennya-doktora-duma",
-      "genres": "Пригоди, Супергеройський екшн, Наукова фантастика",
+      "id": "ternopil-1262",
+      "title": "Джуманджі: Велика втеча",
+      "slug": "dzhumandzhi-velika-vtecha",
+      "genres": "Комедія, Пригоди, Екшн",
       "ageLimit": "12+",
-      "poster": "https://firebasestorage.googleapis.com/v0/b/miromax-cda62.appspot.com/o/moviesPosters%2F1794499322535?alt=media",
-      "trailer": "https://www.youtube.com/embed/vbnyZaeQoDw",
+      "poster": "https://firebasestorage.googleapis.com/v0/b/miromax-cda62.appspot.com/o/moviesPosters%2F1797610556784?alt=media",
+      "trailer": "https://www.youtube.com/embed/V3zdV44tFI0",
       "showtimes": [
         {
-          "time": "13:35",
-          "hall": "Зал №4",
+          "time": "10:00",
+          "hall": "Зал №3",
           "format": "2D"
         },
         {
-          "time": "16:50",
-          "hall": "Зал №4",
+          "time": "12:15",
+          "hall": "Зал №1",
           "format": "2D"
         },
         {
-          "time": "20:10",
-          "hall": "Зал №4",
+          "time": "14:35",
+          "hall": "Зал №1",
+          "format": "2D"
+        },
+        {
+          "time": "19:05",
+          "hall": "Зал №1",
           "format": "2D"
         }
       ],
-      "detailUrl": "https://miromax.ua/movies/mesniki-shodzhennya-doktora-duma?cinema=ternopil"
+      "detailUrl": "https://miromax.ua/movies/dzhumandzhi-velika-vtecha?cinema=ternopil"
+    },
+    {
+      "id": "ternopil-1256",
+      "title": "Angry Birds у кіно-3 3Д",
+      "slug": "angry-birds-u-kino-3-3d",
+      "genres": "Сімейний, Анімаційна пригода",
+      "ageLimit": "0+",
+      "poster": "https://firebasestorage.googleapis.com/v0/b/miromax-cda62.appspot.com/o/moviesPosters%2F1797338362947?alt=media",
+      "trailer": "https://www.youtube.com/embed/poYxV0fbfy4",
+      "showtimes": [
+        {
+          "time": "12:05",
+          "hall": "Зал №2",
+          "format": "3D"
+        }
+      ],
+      "detailUrl": "https://miromax.ua/movies/angry-birds-u-kino-3-3d?cinema=ternopil"
     },
     {
       "id": "ternopil-1257",
@@ -127,8 +105,8 @@
       "trailer": "https://www.youtube.com/embed/GVywrltfzmE",
       "showtimes": [
         {
-          "time": "12:35",
-          "hall": "Зал №1",
+          "time": "10:05",
+          "hall": "Зал №2",
           "format": "2D"
         },
         {
@@ -155,6 +133,77 @@
         }
       ],
       "detailUrl": "https://miromax.ua/movies/skrudzh-i-duhi-rizdva?cinema=ternopil"
+    },
+    {
+      "id": "ternopil-1248",
+      "title": "Месники: Сходження Доктора Дума 3Д",
+      "slug": "mesniki-shodzhennya-doktora-duma-3d",
+      "genres": "Пригоди, Супергеройський екшн, Наукова фантастика",
+      "ageLimit": "12+",
+      "poster": "https://firebasestorage.googleapis.com/v0/b/miromax-cda62.appspot.com/o/moviesPosters%2F1794499322145?alt=media",
+      "trailer": "https://www.youtube.com/embed/BjDX6IVzlZk",
+      "showtimes": [
+        {
+          "time": "14:05",
+          "hall": "Зал №2",
+          "format": "3D"
+        },
+        {
+          "time": "17:20",
+          "hall": "Зал №2",
+          "format": "3D"
+        }
+      ],
+      "detailUrl": "https://miromax.ua/movies/mesniki-shodzhennya-doktora-duma-3d?cinema=ternopil"
+    },
+    {
+      "id": "ternopil-1249",
+      "title": "Месники: Сходження Доктора Дума",
+      "slug": "mesniki-shodzhennya-doktora-duma",
+      "genres": "Пригоди, Супергеройський екшн, Наукова фантастика",
+      "ageLimit": "12+",
+      "poster": "https://firebasestorage.googleapis.com/v0/b/miromax-cda62.appspot.com/o/moviesPosters%2F1794499322535?alt=media",
+      "trailer": "https://www.youtube.com/embed/vbnyZaeQoDw",
+      "showtimes": [
+        {
+          "time": "10:20",
+          "hall": "Зал №4",
+          "format": "2D"
+        },
+        {
+          "time": "13:35",
+          "hall": "Зал №4",
+          "format": "2D"
+        },
+        {
+          "time": "16:50",
+          "hall": "Зал №4",
+          "format": "2D"
+        },
+        {
+          "time": "20:10",
+          "hall": "Зал №4",
+          "format": "2D"
+        }
+      ],
+      "detailUrl": "https://miromax.ua/movies/mesniki-shodzhennya-doktora-duma?cinema=ternopil"
+    },
+    {
+      "id": "ternopil-1239",
+      "title": "Чарокрай: Королівство магії",
+      "slug": "charokraj-korolivstvo-magiyi",
+      "genres": "Фентезі, Пригоди, Анімація, Сімейний, Комедія",
+      "ageLimit": "0+",
+      "poster": "https://firebasestorage.googleapis.com/v0/b/miromax-cda62.appspot.com/o/moviesPosters%2F1794231103309?alt=media",
+      "trailer": "https://www.youtube.com/embed/bkO8GantLL8",
+      "showtimes": [
+        {
+          "time": "10:10",
+          "hall": "Зал №1",
+          "format": "2D"
+        }
+      ],
+      "detailUrl": "https://miromax.ua/movies/charokraj-korolivstvo-magiyi?cinema=ternopil"
     },
     {
       "id": "ternopil-1240",
