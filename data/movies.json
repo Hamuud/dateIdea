@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T00:59:50.912834+00:00",
+  "updatedAt": "2026-12-27T00:27:52.544746+00:00",
   "cinema": "ternopil",
   "movies": [
     {
@@ -135,6 +135,23 @@
       "detailUrl": "https://miromax.ua/movies/skrudzh-i-duhi-rizdva?cinema=ternopil"
     },
     {
+      "id": "ternopil-1239",
+      "title": "Чарокрай: Королівство магії",
+      "slug": "charokraj-korolivstvo-magiyi",
+      "genres": "Фентезі, Пригоди, Анімація, Сімейний, Комедія",
+      "ageLimit": "0+",
+      "poster": "https://firebasestorage.googleapis.com/v0/b/miromax-cda62.appspot.com/o/moviesPosters%2F1794231103309?alt=media",
+      "trailer": "https://www.youtube.com/embed/bkO8GantLL8",
+      "showtimes": [
+        {
+          "time": "10:10",
+          "hall": "Зал №1",
+          "format": "2D"
+        }
+      ],
+      "detailUrl": "https://miromax.ua/movies/charokraj-korolivstvo-magiyi?cinema=ternopil"
+    },
+    {
       "id": "ternopil-1248",
       "title": "Месники: Сходження Доктора Дума 3Д",
       "slug": "mesniki-shodzhennya-doktora-duma-3d",
@@ -187,23 +204,6 @@
         }
       ],
       "detailUrl": "https://miromax.ua/movies/mesniki-shodzhennya-doktora-duma?cinema=ternopil"
-    },
-    {
-      "id": "ternopil-1239",
-      "title": "Чарокрай: Королівство магії",
-      "slug": "charokraj-korolivstvo-magiyi",
-      "genres": "Фентезі, Пригоди, Анімація, Сімейний, Комедія",
-      "ageLimit": "0+",
-      "poster": "https://firebasestorage.googleapis.com/v0/b/miromax-cda62.appspot.com/o/moviesPosters%2F1794231103309?alt=media",
-      "trailer": "https://www.youtube.com/embed/bkO8GantLL8",
-      "showtimes": [
-        {
-          "time": "10:10",
-          "hall": "Зал №1",
-          "format": "2D"
-        }
-      ],
-      "detailUrl": "https://miromax.ua/movies/charokraj-korolivstvo-magiyi?cinema=ternopil"
     },
     {
       "id": "ternopil-1240",
