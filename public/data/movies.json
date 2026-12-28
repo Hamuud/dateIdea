@@ -1,34 +1,7 @@
 {
-  "updatedAt": "2026-12-27T00:27:52.544746+00:00",
+  "updatedAt": "2026-12-28T00:49:14.013796+00:00",
   "cinema": "ternopil",
   "movies": [
-    {
-      "id": "ternopil-1247",
-      "title": "Дюна: Частина третя",
-      "slug": "dyuna-chastina-tretya",
-      "genres": "Драма, Пригоди, Екшн, Наукова фантастика",
-      "ageLimit": "16+",
-      "poster": "https://firebasestorage.googleapis.com/v0/b/miromax-cda62.appspot.com/o/moviesPosters%2F1794499321958?alt=media",
-      "trailer": "https://www.youtube.com/embed/rL5Vi2FWhRM",
-      "showtimes": [
-        {
-          "time": "14:45",
-          "hall": "Зал №3",
-          "format": "2D"
-        },
-        {
-          "time": "17:35",
-          "hall": "Зал №3",
-          "format": "2D"
-        },
-        {
-          "time": "20:25",
-          "hall": "Зал №3",
-          "format": "2D"
-        }
-      ],
-      "detailUrl": "https://miromax.ua/movies/dyuna-chastina-tretya?cinema=ternopil"
-    },
     {
       "id": "ternopil-1261",
       "title": "Джуманджі: Велика втеча 3Д",
@@ -118,21 +91,31 @@
       "detailUrl": "https://miromax.ua/movies/angry-birds-u-kino-3?cinema=ternopil"
     },
     {
-      "id": "ternopil-1218",
-      "title": "Скрудж і духи Різдва",
-      "slug": "skrudzh-i-duhi-rizdva",
-      "genres": "Комедія, Фентезі",
-      "ageLimit": "12+",
-      "poster": "https://firebasestorage.googleapis.com/v0/b/miromax-cda62.appspot.com/o/moviesPosters%2F1791465748234?alt=media",
-      "trailer": "https://www.youtube.com/embed/Ilq8aFncMP4",
+      "id": "ternopil-1247",
+      "title": "Дюна: Частина третя",
+      "slug": "dyuna-chastina-tretya",
+      "genres": "Драма, Пригоди, Екшн, Наукова фантастика",
+      "ageLimit": "16+",
+      "poster": "https://firebasestorage.googleapis.com/v0/b/miromax-cda62.appspot.com/o/moviesPosters%2F1794499321958?alt=media",
+      "trailer": "https://www.youtube.com/embed/rL5Vi2FWhRM",
       "showtimes": [
         {
-          "time": "12:25",
+          "time": "14:45",
+          "hall": "Зал №3",
+          "format": "2D"
+        },
+        {
+          "time": "17:35",
+          "hall": "Зал №3",
+          "format": "2D"
+        },
+        {
+          "time": "20:25",
           "hall": "Зал №3",
           "format": "2D"
         }
       ],
-      "detailUrl": "https://miromax.ua/movies/skrudzh-i-duhi-rizdva?cinema=ternopil"
+      "detailUrl": "https://miromax.ua/movies/dyuna-chastina-tretya?cinema=ternopil"
     },
     {
       "id": "ternopil-1239",
@@ -150,6 +133,23 @@
         }
       ],
       "detailUrl": "https://miromax.ua/movies/charokraj-korolivstvo-magiyi?cinema=ternopil"
+    },
+    {
+      "id": "ternopil-1218",
+      "title": "Скрудж і духи Різдва",
+      "slug": "skrudzh-i-duhi-rizdva",
+      "genres": "Комедія, Фентезі",
+      "ageLimit": "12+",
+      "poster": "https://firebasestorage.googleapis.com/v0/b/miromax-cda62.appspot.com/o/moviesPosters%2F1791465748234?alt=media",
+      "trailer": "https://www.youtube.com/embed/Ilq8aFncMP4",
+      "showtimes": [
+        {
+          "time": "12:25",
+          "hall": "Зал №3",
+          "format": "2D"
+        }
+      ],
+      "detailUrl": "https://miromax.ua/movies/skrudzh-i-duhi-rizdva?cinema=ternopil"
     },
     {
       "id": "ternopil-1248",
