@@ -1,68 +1,7 @@
 {
-  "updatedAt": "2026-12-31T01:33:20.788013+00:00",
+  "updatedAt": "2027-01-01T01:49:44.596886+00:00",
   "cinema": "ternopil",
   "movies": [
-    {
-      "id": "ternopil-1256",
-      "title": "Angry Birds у кіно-3 3Д",
-      "slug": "angry-birds-u-kino-3-3d",
-      "genres": "Сімейний, Анімаційна пригода",
-      "ageLimit": "0+",
-      "poster": "https://firebasestorage.googleapis.com/v0/b/miromax-cda62.appspot.com/o/moviesPosters%2F1797338362947?alt=media",
-      "trailer": "https://www.youtube.com/embed/0-gWmqjD2N0",
-      "showtimes": [
-        {
-          "time": "10:15",
-          "hall": "Зал №2",
-          "format": "3D"
-        }
-      ],
-      "detailUrl": "https://miromax.ua/movies/angry-birds-u-kino-3-3d?cinema=ternopil"
-    },
-    {
-      "id": "ternopil-1257",
-      "title": "Angry Birds у кіно-3",
-      "slug": "angry-birds-u-kino-3",
-      "genres": "Сімейний, Анімаційна пригода",
-      "ageLimit": "0+",
-      "poster": "https://firebasestorage.googleapis.com/v0/b/miromax-cda62.appspot.com/o/moviesPosters%2F1797338363381?alt=media",
-      "trailer": "https://www.youtube.com/embed/FjYzudbOzlY",
-      "showtimes": [
-        {
-          "time": "12:50",
-          "hall": "Зал №1",
-          "format": "2D"
-        }
-      ],
-      "detailUrl": "https://miromax.ua/movies/angry-birds-u-kino-3?cinema=ternopil"
-    },
-    {
-      "id": "ternopil-1270",
-      "title": "Два Різдва, Одна Леся",
-      "slug": "dva-rizdva-odna-lesya",
-      "genres": "Сімейний, Комедія",
-      "ageLimit": "0+",
-      "poster": "https://firebasestorage.googleapis.com/v0/b/miromax-cda62.appspot.com/o/moviesPosters%2F1797941705492?alt=media",
-      "trailer": "https://www.youtube.com/embed/bwFkz6p9Ik8",
-      "showtimes": [
-        {
-          "time": "12:05",
-          "hall": "Зал №4",
-          "format": "2D"
-        },
-        {
-          "time": "14:00",
-          "hall": "Зал №4",
-          "format": "2D"
-        },
-        {
-          "time": "15:55",
-          "hall": "Зал №4",
-          "format": "2D"
-        }
-      ],
-      "detailUrl": "https://miromax.ua/movies/dva-rizdva-odna-lesya?cinema=ternopil"
-    },
     {
       "id": "ternopil-1261",
       "title": "Джуманджі: Велика втеча 3Д",
@@ -73,12 +12,12 @@
       "trailer": "https://www.youtube.com/embed/V3zdV44tFI0",
       "showtimes": [
         {
-          "time": "12:25",
+          "time": "12:30",
           "hall": "Зал №2",
           "format": "3D"
         },
         {
-          "time": "14:50",
+          "time": "15:00",
           "hall": "Зал №2",
           "format": "3D"
         }
@@ -92,76 +31,25 @@
       "genres": "Комедія, Пригоди, Екшн",
       "ageLimit": "12+",
       "poster": "https://firebasestorage.googleapis.com/v0/b/miromax-cda62.appspot.com/o/moviesPosters%2F1797610556784?alt=media",
-      "trailer": "https://www.youtube.com/embed/xs3PaXSgaXQ",
+      "trailer": "https://www.youtube.com/embed/V3zdV44tFI0",
       "showtimes": [
         {
-          "time": "10:30",
+          "time": "16:30",
+          "hall": "Зал №4",
+          "format": "2D"
+        },
+        {
+          "time": "18:25",
+          "hall": "Зал №1",
+          "format": "2D"
+        },
+        {
+          "time": "20:55",
           "hall": "Зал №1",
           "format": "2D"
         }
       ],
       "detailUrl": "https://miromax.ua/movies/dzhumandzhi-velika-vtecha?cinema=ternopil"
-    },
-    {
-      "id": "ternopil-1271",
-      "title": "Астерікс у королівстві Нубії",
-      "slug": "asteriks-u-korolivstvi-nubiyi",
-      "genres": "Анімація, Пригоди, Комедія",
-      "ageLimit": "0+",
-      "poster": "https://firebasestorage.googleapis.com/v0/b/miromax-cda62.appspot.com/o/moviesPosters%2F1798557281616?alt=media",
-      "trailer": "https://www.youtube.com/embed/LzL7o9HCsKk",
-      "showtimes": [
-        {
-          "time": "10:20",
-          "hall": "Зал №4",
-          "format": "2D"
-        },
-        {
-          "time": "11:45",
-          "hall": "Зал №3",
-          "format": "2D"
-        }
-      ],
-      "detailUrl": "https://miromax.ua/movies/asteriks-u-korolivstvi-nubiyi?cinema=ternopil"
-    },
-    {
-      "id": "ternopil-1265",
-      "title": "Дивовижні пригоди Нільса",
-      "slug": "divovizhni-prigodi-nilsa",
-      "genres": "Анімація",
-      "ageLimit": "0+",
-      "poster": "https://firebasestorage.googleapis.com/v0/b/miromax-cda62.appspot.com/o/moviesPosters%2F1797861812995?alt=media",
-      "trailer": "https://www.youtube.com/embed/K9HV494hPqY",
-      "showtimes": [
-        {
-          "time": "10:00",
-          "hall": "Зал №3",
-          "format": "2D"
-        },
-        {
-          "time": "13:30",
-          "hall": "Зал №3",
-          "format": "2D"
-        }
-      ],
-      "detailUrl": "https://miromax.ua/movies/divovizhni-prigodi-nilsa?cinema=ternopil"
-    },
-    {
-      "id": "ternopil-1218",
-      "title": "Скрудж і духи Різдва",
-      "slug": "skrudzh-i-duhi-rizdva",
-      "genres": "Комедія, Фентезі",
-      "ageLimit": "12+",
-      "poster": "https://firebasestorage.googleapis.com/v0/b/miromax-cda62.appspot.com/o/moviesPosters%2F1791465748234?alt=media",
-      "trailer": "https://www.youtube.com/embed/zOohTNVEA2Q",
-      "showtimes": [
-        {
-          "time": "15:30",
-          "hall": "Зал №3",
-          "format": "2D"
-        }
-      ],
-      "detailUrl": "https://miromax.ua/movies/skrudzh-i-duhi-rizdva?cinema=ternopil"
     },
     {
       "id": "ternopil-1247",
@@ -173,17 +61,73 @@
       "trailer": "https://www.youtube.com/embed/rL5Vi2FWhRM",
       "showtimes": [
         {
-          "time": "10:45",
+          "time": "17:00",
           "hall": "ONYX",
           "format": "2D"
         },
         {
-          "time": "15:00",
-          "hall": "Зал №1",
+          "time": "20:25",
+          "hall": "Зал №3",
           "format": "2D"
         }
       ],
       "detailUrl": "https://miromax.ua/movies/dyuna-chastina-tretya?cinema=ternopil"
+    },
+    {
+      "id": "ternopil-1256",
+      "title": "Angry Birds у кіно-3 3Д",
+      "slug": "angry-birds-u-kino-3-3d",
+      "genres": "Сімейний, Анімаційна пригода",
+      "ageLimit": "0+",
+      "poster": "https://firebasestorage.googleapis.com/v0/b/miromax-cda62.appspot.com/o/moviesPosters%2F1797338362947?alt=media",
+      "trailer": "https://www.youtube.com/embed/0-gWmqjD2N0",
+      "showtimes": [
+        {
+          "time": "17:25",
+          "hall": "Зал №2",
+          "format": "3D"
+        }
+      ],
+      "detailUrl": "https://miromax.ua/movies/angry-birds-u-kino-3-3d?cinema=ternopil"
+    },
+    {
+      "id": "ternopil-1257",
+      "title": "Angry Birds у кіно-3",
+      "slug": "angry-birds-u-kino-3",
+      "genres": "Сімейний, Анімаційна пригода",
+      "ageLimit": "0+",
+      "poster": "https://firebasestorage.googleapis.com/v0/b/miromax-cda62.appspot.com/o/moviesPosters%2F1797338363381?alt=media",
+      "trailer": "https://www.youtube.com/embed/GVywrltfzmE",
+      "showtimes": [
+        {
+          "time": "12:40",
+          "hall": "Зал №1",
+          "format": "2D"
+        },
+        {
+          "time": "14:40",
+          "hall": "Зал №1",
+          "format": "2D"
+        }
+      ],
+      "detailUrl": "https://miromax.ua/movies/angry-birds-u-kino-3?cinema=ternopil"
+    },
+    {
+      "id": "ternopil-1248",
+      "title": "Месники: Сходження Доктора Дума 3Д",
+      "slug": "mesniki-shodzhennya-doktora-duma-3d",
+      "genres": "Пригоди, Супергеройський екшн, Наукова фантастика",
+      "ageLimit": "12+",
+      "poster": "https://firebasestorage.googleapis.com/v0/b/miromax-cda62.appspot.com/o/moviesPosters%2F1794499322145?alt=media",
+      "trailer": "https://www.youtube.com/embed/f-lBRMSd90Q",
+      "showtimes": [
+        {
+          "time": "19:25",
+          "hall": "Зал №2",
+          "format": "3D"
+        }
+      ],
+      "detailUrl": "https://miromax.ua/movies/mesniki-shodzhennya-doktora-duma-3d?cinema=ternopil"
     },
     {
       "id": "ternopil-1249",
@@ -192,15 +136,113 @@
       "genres": "Пригоди, Супергеройський екшн, Наукова фантастика",
       "ageLimit": "12+",
       "poster": "https://firebasestorage.googleapis.com/v0/b/miromax-cda62.appspot.com/o/moviesPosters%2F1794499322535?alt=media",
-      "trailer": "https://www.youtube.com/embed/vbnyZaeQoDw",
+      "trailer": "https://www.youtube.com/embed/f-lBRMSd90Q",
       "showtimes": [
         {
           "time": "13:45",
           "hall": "ONYX",
           "format": "2D"
+        },
+        {
+          "time": "20:05",
+          "hall": "ONYX",
+          "format": "2D"
         }
       ],
       "detailUrl": "https://miromax.ua/movies/mesniki-shodzhennya-doktora-duma?cinema=ternopil"
+    },
+    {
+      "id": "ternopil-1270",
+      "title": "Два Різдва, Одна Леся",
+      "slug": "dva-rizdva-odna-lesya",
+      "genres": "Сімейний, Комедія",
+      "ageLimit": "0+",
+      "poster": "https://firebasestorage.googleapis.com/v0/b/miromax-cda62.appspot.com/o/moviesPosters%2F1797941705492?alt=media",
+      "trailer": "https://www.youtube.com/embed/bwFkz6p9Ik8",
+      "showtimes": [
+        {
+          "time": "14:35",
+          "hall": "Зал №4",
+          "format": "2D"
+        },
+        {
+          "time": "18:55",
+          "hall": "Зал №4",
+          "format": "2D"
+        },
+        {
+          "time": "21:10",
+          "hall": "Зал №4",
+          "format": "2D"
+        }
+      ],
+      "detailUrl": "https://miromax.ua/movies/dva-rizdva-odna-lesya?cinema=ternopil"
+    },
+    {
+      "id": "ternopil-1265",
+      "title": "Дивовижні пригоди Нільса",
+      "slug": "divovizhni-prigodi-nilsa",
+      "genres": "Анімація",
+      "ageLimit": "0+",
+      "poster": "https://firebasestorage.googleapis.com/v0/b/miromax-cda62.appspot.com/o/moviesPosters%2F1797861812995?alt=media",
+      "trailer": "https://www.youtube.com/embed/K9HV494hPqY",
+      "showtimes": [
+        {
+          "time": "12:50",
+          "hall": "Зал №4",
+          "format": "2D"
+        },
+        {
+          "time": "14:30",
+          "hall": "Зал №3",
+          "format": "2D"
+        },
+        {
+          "time": "16:40",
+          "hall": "Зал №1",
+          "format": "2D"
+        }
+      ],
+      "detailUrl": "https://miromax.ua/movies/divovizhni-prigodi-nilsa?cinema=ternopil"
+    },
+    {
+      "id": "ternopil-1271",
+      "title": "Астерікс у королівстві Нубії",
+      "slug": "asteriks-u-korolivstvi-nubiyi",
+      "genres": "Анімація, Пригоди, Комедія",
+      "ageLimit": "0+",
+      "poster": "https://firebasestorage.googleapis.com/v0/b/miromax-cda62.appspot.com/o/moviesPosters%2F1798557281616?alt=media",
+      "trailer": "https://www.youtube.com/embed/LzL7o9HCsKk",
+      "showtimes": [
+        {
+          "time": "12:45",
+          "hall": "Зал №3",
+          "format": "2D"
+        },
+        {
+          "time": "16:15",
+          "hall": "Зал №3",
+          "format": "2D"
+        }
+      ],
+      "detailUrl": "https://miromax.ua/movies/asteriks-u-korolivstvi-nubiyi?cinema=ternopil"
+    },
+    {
+      "id": "ternopil-1218",
+      "title": "Скрудж і духи Різдва",
+      "slug": "skrudzh-i-duhi-rizdva",
+      "genres": "Комедія, Фентезі",
+      "ageLimit": "12+",
+      "poster": "https://firebasestorage.googleapis.com/v0/b/miromax-cda62.appspot.com/o/moviesPosters%2F1791465748234?alt=media",
+      "trailer": "https://www.youtube.com/embed/Ilq8aFncMP4",
+      "showtimes": [
+        {
+          "time": "18:05",
+          "hall": "Зал №3",
+          "format": "2D"
+        }
+      ],
+      "detailUrl": "https://miromax.ua/movies/skrudzh-i-duhi-rizdva?cinema=ternopil"
     }
   ]
 }
